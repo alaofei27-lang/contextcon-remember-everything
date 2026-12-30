@@ -78,3 +78,6 @@ node --test   # 82 tests, zero dependencies, Node >= 18
 2. Read `src/agents.js` (211 lines) — host learns, planner plans from memory.
 3. Read the forget-me test — memory gone, trace scrubbed, tombstone contains
    no deleted content, planner stops applying the constraint.
+
+## Links
+- Public repo: https://github.com/alaofei27-lang/contextcon-remember-everything
