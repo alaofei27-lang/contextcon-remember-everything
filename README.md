@@ -33,7 +33,8 @@ context layer).
 ## Run
 
 ```sh
-node --test        # 82 tests, no dependencies
+node scripts/demo.js   # full story in one command (local datapack — not Meko)
+node --test            # 83 tests, no dependencies
 ```
 
 ## Stop-loss lines

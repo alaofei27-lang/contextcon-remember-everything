@@ -55,5 +55,5 @@ verified, it errors instead of faking a Meko demo."
 
 ## Shot 7 — Close (4:10–4:30)
 `node --test` all green; repo URL on screen.
-Narration: "Twenty-three tests, zero dependencies. Learn once, plan anywhere,
+Narration: "Eighty-three tests, zero dependencies. Learn once, plan anywhere,
 forget for real."

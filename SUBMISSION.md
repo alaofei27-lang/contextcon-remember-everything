@@ -68,7 +68,8 @@ in the repo — a disclosed mock may still be judged non-compliant.
 ## Run it
 
 ```sh
-node --test   # 82 tests, zero dependencies, Node >= 18
+node scripts/demo.js   # learn -> plan -> scope -> forget -> ask-again, self-asserting
+node --test            # 83 tests, zero dependencies, Node >= 18
 ```
 
 ## Judge's 60-second check
